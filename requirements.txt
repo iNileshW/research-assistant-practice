@@ -1,0 +1,4 @@
+fastmcp
+pandas
+langchain-anthropic
+langchain-core
